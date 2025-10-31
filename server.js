@@ -12,7 +12,7 @@ const PORT = process.env.PORT || 5000;
 // --- Middleware ---
 // Enable CORS for your Next.js app (assuming it runs on localhost:3000)
 app.use(cors({
-  origin: 'http://localhost:3000'
+  origin: process.env.FE_URL || 'http://localhost:3000',
 }));
 app.use(express.json());
 
